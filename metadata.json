@@ -1,0 +1,6 @@
+{
+  "name": "Inventory Count Dashboard",
+  "description": "Inventory counting dashboard with Excel imports, SAP stocks reconciliation, and custom reportings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
